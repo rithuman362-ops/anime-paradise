@@ -1,0 +1,9 @@
+{
+  "name": "ANIME PARADISE",
+  "short_name": "Anime Paradise",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0713",
+  "theme_color": "#10091f",
+  "orientation": "portrait"
+}
