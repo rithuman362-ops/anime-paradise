@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10091f">
+<title>Anime Paradise</title>
+<style>
+:root{--bg:#0b0713;--panel:#151022;--panel2:#1d1530;--line:#302344;--purple:#9b6cff;--pink:#e879f9;--text:#f7f2ff;--muted:#aaa0bd;--green:#70e1b1}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#281345 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:0}.top{position:sticky;top:0;z-index:5;background:#0d0818eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:13px max(4vw,16px);gap:14px}.brand{display:flex;align-items:center;gap:9px;font-weight:900;letter-spacing:.3px;font-size:18px}.brand-mark{width:39px;height:39px;color:#d6b9ff;flex:none;filter:drop-shadow(0 0 8px #9b6cff66)}.brand-words{display:flex;gap:5px}.brand-words b{color:var(--pink)}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav button,.ghost{background:transparent;color:var(--muted);padding:9px 12px;border-radius:10px}.nav button.active,.nav button:hover,.ghost:hover{background:var(--panel2);color:white}.primary{background:linear-gradient(110deg,var(--purple),#bd5ce8);color:white;padding:10px 16px;border-radius:11px;font-weight:700}.wrap{max-width:1200px;margin:auto;padding:26px 18px 60px}.hero{padding:35px 28px;border:1px solid #513477;border-radius:22px;background:linear-gradient(110deg,#24123d 0%,#171026 65%,#211034 100%);position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;right:8%;top:0;font-size:150px;color:#ffffff0b}.eyebrow{color:#d6b9ff;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}.hero h1{font-size:clamp(30px,6vw,54px);line-height:1.08;margin:10px 0}.hero p{color:#c4b8d4;max-width:550px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.search{display:flex;gap:9px;margin:22px 0}.search input,.field{background:#171122;border:1px solid var(--line);color:white;border-radius:11px;padding:12px 14px;min-width:0;outline:none}.search input{flex:1}.search input:focus,.field:focus{border-color:var(--purple)}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 13px}.section-head h2{margin:0;font-size:21px}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:16px}.anime{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.18s}.anime:hover{transform:translateY(-3px);border-color:#8c60c5}.poster{width:100%;aspect-ratio:2/3;object-fit:cover;background:#211832;display:block}.anime-info{padding:10px}.anime-title{font-weight:750;line-height:1.3;min-height:40px}.sub{font-size:12px;color:var(--muted);margin:5px 0 9px}.smallbtn{background:#2b1d40;color:#eee;padding:8px 10px;border-radius:9px;width:100%;font-size:13px}.smallbtn:hover{background:#493064}.tabs{display:flex;gap:7px;overflow:auto;padding-bottom:5px}.tabs button{white-space:nowrap;background:#171122;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:8px 13px}.tabs button.active{background:#392454;color:white;border-color:#8053b6}.empty{border:1px dashed #49385e;border-radius:15px;padding:30px;text-align:center;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.stat{background:#120d1d;border:1px solid var(--line);padding:13px;border-radius:13px}.stat b{font-size:23px;display:block}.stat span{font-size:12px;color:var(--muted)}.modal{position:fixed;inset:0;background:#000b;z-index:10;display:none;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.dialog{width:min(440px,100%);background:#171122;border:1px solid #49345f;border-radius:18px;padding:20px;max-height:90vh;overflow:auto}.dialog h2{margin:0 0 15px}.field{width:100%;margin:6px 0 12px}.dialog label{font-size:13px;color:#c7bad8}.close{float:right;background:transparent;color:#bfb2ce;font-size:22px}.notice{padding:11px 13px;background:#211735;border:1px solid #49345f;border-radius:10px;color:#d8c8ed;margin:12px 0;font-size:13px}.hide{display:none!important}footer{text-align:center;color:#776c88;padding:25px;font-size:12px}@media(max-width:620px){.top{align-items:flex-start}.nav{max-width:190px}.hero{padding:25px 19px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.search{flex-wrap:wrap}.search input{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 15h34M11 20h26M15 20v17M33 20v17M8 39h32" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M24 5 8 15h32L24 5Z" fill="#9b6cff" stroke="#d6b9ff" stroke-width="1.5"/><path d="m18 35 6-9 6 9" fill="none" stroke="#e879f9" stroke-width="2.5" stroke-linecap="round"/><path d="M39 7v5m-2.5-2.5h5" stroke="#e879f9" stroke-width="1.8" stroke-linecap="round"/></svg><span class="brand-words">ANIME <b>PARADISE</b></span></div>
+  <nav class="nav">
+    <button class="active" data-page="discover">Discover</button>
+    <button data-page="library">My Library</button>
+  </nav>
+  <button class="primary" id="accountBtn">Sign in</button>
+</header>
+<main class="wrap">
+  <section id="discoverPage">
+    <div class="hero">
+      <div class="eyebrow">Your anime universe</div>
+      <h1>Find your next<br><span style="color:#d6a7ff">favourite story.</span></h1>
+      <p>Discover anime, build your personal watchlist and keep every episode in progress organised.</p>
+      <div class="row"><button class="primary" onclick="document.getElementById('animeSearch').focus()">Explore anime</button><span class="muted" id="welcomeText">A home for every anime fan.</span></div>
+    </div>
+    <div class="search"><input id="animeSearch" placeholder="Search anime titles..." autocomplete="off"><button class="primary" id="searchBtn">Search</button></div>
+    <div class="section-head"><h2 id="resultsTitle">Popular anime</h2><span class="muted" id="resultCount"></span></div>
+    <div id="animeGrid" class="grid"></div>
+  </section>
+  <section id="libraryPage" class="hide">
+    <div class="section-head"><div><div class="eyebrow">Your collection</div><h2>My Library</h2></div><span class="muted" id="syncState">Sign in to sync</span></div>
+    <div class="stats">
+      <div class="stat"><b id="totalCount">0</b><span>Total anime</span></div><div class="stat"><b id="watchCount">0</b><span>Watching</span></div><div class="stat"><b id="completeCount">0</b><span>Completed</span></div><div class="stat"><b id="planCount">0</b><span>Plan to watch</span></div>
+    </div>
+    <div class="section-head"><div class="tabs" id="libraryTabs">
+      <button class="active" data-status="All">All</button><button data-status="Watching">Watching</button><button data-status="Completed">Completed</button><button data-status="Plan to Watch">Plan to Watch</button><button data-status="Dropped">Dropped</button>
+    </div></div>
+    <div id="libraryGrid" class="grid"></div>
+  </section>
+</main>
+<footer>ANIME PARADISE · Made for anime fans</footer>
+
+<div class="modal" id="authModal"><div class="dialog">
+  <button class="close" data-close="authModal">×</button><h2 id="authTitle">Welcome back</h2>
+  <div class="notice">Sign in to keep your anime library synced to your account.</div>
+  <label>Email</label><input class="field" id="authEmail" type="email" placeholder="you@example.com">
+  <label>Password</label><input class="field" id="authPassword" type="password" placeholder="At least 6 characters">
+  <button class="primary" style="width:100%;margin:5px 0" id="emailBtn">Sign in</button>
+  <button class="smallbtn" id="googleBtn">Continue with Google</button>
+  <p class="muted" style="font-size:13px;text-align:center"><span id="authSwitchText">New here?</span> <a href="#" id="authSwitch" style="color:#d6a7ff">Create account</a></p>
+  <p id="authMessage" class="muted"></p>
+</div></div>
+
+<div class="modal" id="addModal"><div class="dialog">
+  <button class="close" data-close="addModal">×</button><h2 id="addTitle">Add to your library</h2>
+  <div id="addAnimeName" class="muted" style="margin-bottom:12px"></div>
+  <label>Status</label><select class="field" id="addStatus"><option>Watching</option><option>Completed</option><option>Plan to Watch</option><option>Dropped</option></select>
+  <label>Episodes watched</label><input class="field" id="addProgress" type="number" min="0" value="0">
+  <label>Your rating (0–10)</label><input class="field" id="addRating" type="number" min="0" max="10" step="0.5" placeholder="Optional">
+  <button class="primary" id="saveAnimeBtn" style="width:100%">Save to library</button>
+  <p id="saveMessage" class="muted"></p>
+</div></div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, GoogleAuthProvider, signInWithPopup, signOut } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import { getFirestore, collection, doc, setDoc, deleteDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyB2bO_s3lSw2cBS8a8GCj7TBbW_ZgfXz9k",
+  authDomain: "anime-paradise-4e331.firebaseapp.com",
+  projectId: "anime-paradise-4e331",
+  storageBucket: "anime-paradise-4e331.firebasestorage.app",
+  messagingSenderId: "39592664792",
+  appId: "1:39592664792:web:4da2436446bad2045d81ad",
+  measurementId: "G-95Q1TDS3FB"
+};
+const firebaseReady = !Object.values(firebaseConfig).some(v => v.startsWith("PASTE_"));
+let auth=null, db=null, currentUser=null, unsubscribe=null, authMode="login";
+let library=JSON.parse(localStorage.getItem("ap_library")||"[]");
+let selectedAnime=null, activeStatus="All", searchTimer=null;
+const $=id=>document.getElementById(id);
+const escapeHtml=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(id,msg){$(id).textContent=msg}
+function showModal(id){$(id).classList.add("show")}
+function closeModal(id){$(id).classList.remove("show")}
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>closeModal(b.dataset.close));
+document.querySelectorAll(".modal").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)closeModal(m.id)}));
+function setPage(page){
+  $("discoverPage").classList.toggle("hide",page!=="discover");$("libraryPage").classList.toggle("hide",page!=="library");
+  document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===page));
+  if(page==="library")renderLibrary();
+}
+document.querySelectorAll("[data-page]").forEach(b=>b.onclick=()=>setPage(b.dataset.page));
+document.querySelectorAll("[data-status]").forEach(b=>b.onclick=()=>{activeStatus=b.dataset.status;document.querySelectorAll("[data-status]").forEach(x=>x.classList.toggle("active",x===b));renderLibrary()});
+function persistLocal(){localStorage.setItem("ap_library",JSON.stringify(library))}
+function updateStats(){
+ $("totalCount").textContent=library.length;
+ $("watchCount").textContent=library.filter(a=>a.status==="Watching").length;
+ $("completeCount").textContent=library.filter(a=>a.status==="Completed").length;
+ $("planCount").textContent=library.filter(a=>a.status==="Plan to Watch").length;
+}
+const animeCache = new Map();
+function normalizeAniList(a){
+ return {mal_id:a.id,title:a.title.english||a.title.romaji||a.title.native||"Untitled",
+ image:a.coverImage?.large||a.coverImage?.medium||"",episodes:a.episodes||0,
+ year:a.seasonYear||a.startDate?.year||null,score:a.averageScore?Number((a.averageScore/10).toFixed(1)):null,
+ genres:a.genres||[],description:a.description||""};
+}
+function card(a,buttonText="Add to library",action="add"){
+ const image=a.image||"";
+ return `<article class="anime"><img class="poster" src="${escapeHtml(image)}" alt="" loading="lazy" onerror="this.style.opacity='.2'"><div class="anime-info"><div class="anime-title">${escapeHtml(a.title)}</div><div class="sub">${escapeHtml(a.year||"Year unknown")} · ${escapeHtml(a.episodes||"?")} eps${a.score?` · ★ ${a.score}`:""}</div><button class="smallbtn" data-action="${action}" data-id="${a.mal_id}">${buttonText}</button></div></article>`;
+}
+const ANILIST_QUERY=`query ($search:String,$page:Int,$perPage:Int){Page(page:$page,perPage:$perPage){media(search:$search,type:ANIME,sort:POPULARITY_DESC,isAdult:false){id title{romaji english native} coverImage{large medium} episodes seasonYear startDate{year} averageScore genres description}}}`;
+async function searchAnime(q=""){
+ $("resultsTitle").textContent=q?`Results for "${q}"`:"Popular anime";
+ $("animeGrid").innerHTML='<div class="empty" style="grid-column:1/-1">Loading anime…</div>';
+ try{
+  const response=await fetch("https://graphql.anilist.co",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({query:ANILIST_QUERY,variables:{search:q||null,page:1,perPage:24}})});
+  if(!response.ok)throw new Error(response.status===429?"AniList is busy. Wait a moment and try again.":`AniList request failed (${response.status}).`);
+  const result=await response.json();
+  if(result.errors?.length)throw new Error(result.errors[0].message||"AniList search error.");
+  const items=(result.data?.Page?.media||[]).map(normalizeAniList);
+  animeCache.clear();items.forEach(a=>animeCache.set(a.mal_id,a));
+  renderGrid(items);
+ }catch(error){
+  $("animeGrid").innerHTML=`<div class="empty" style="grid-column:1/-1">${escapeHtml(error.message)}<br><br>Check your internet connection and try again.</div>`;
+ }
+}
+function renderGrid(items){$("animeGrid").innerHTML=items.length?items.map(a=>card(a)).join(""):'<div class="empty" style="grid-column:1/-1">No anime found. Try another title.</div>';$("resultCount").textContent=items.length?`${items.length} results`:""}
+$("searchBtn").onclick=()=>searchAnime($("animeSearch").value.trim());
+$("animeSearch").addEventListener("keydown",e=>{if(e.key==="Enter")searchAnime($("animeSearch").value.trim())});
+$("animeSearch").addEventListener("input",()=>{clearTimeout(searchTimer);const q=$("animeSearch").value.trim();if(q.length>2)searchTimer=setTimeout(()=>searchAnime(q),650)});
+$("animeGrid").addEventListener("click",e=>{const b=e.target.closest("[data-action=add]");if(!b)return;const a=animeCache.get(Number(b.dataset.id));if(a)openAdd(a)});
+function openAdd(a){
+ selectedAnime={mal_id:a.mal_id,title:a.title,image:a.image||"",episodes:a.episodes||0,year:a.year||null,score:a.score||null};
+ $("addAnimeName").textContent=a.title;$("addProgress").value=0;$("addProgress").max=a.episodes||9999;$("addRating").value="";$("addStatus").value="Watching";toast("saveMessage","");showModal("addModal");
+}
+function renderLibrary(){
+ updateStats();const items=activeStatus==="All"?library:library.filter(a=>a.status===activeStatus);
+ $("libraryGrid").innerHTML=items.length?items.map(a=>`<article class="anime"><img class="poster" src="${escapeHtml(a.image)}" alt="" loading="lazy"><div class="anime-info"><div class="anime-title">${escapeHtml(a.title)}</div><div class="sub">${escapeHtml(a.status)} · ${Number(a.progress)||0}/${a.episodes||"?"} eps${a.rating?` · ★ ${a.rating}`:""}</div><button class="smallbtn" data-edit="${a.mal_id}">Update progress</button><button class="smallbtn" style="margin-top:6px" data-remove="${a.mal_id}">Remove</button></div></article>`).join(""):'<div class="empty" style="grid-column:1/-1">Your library is empty. Discover anime and add your first title.</div>';
+}
+$("libraryGrid").addEventListener("click",async e=>{
+ const edit=e.target.closest("[data-edit]");const remove=e.target.closest("[data-remove]");
+ if(edit){const a=library.find(x=>x.mal_id===Number(edit.dataset.edit));if(!a)return;selectedAnime=a;$("addAnimeName").textContent=a.title;$("addStatus").value=a.status;$("addProgress").value=a.progress||0;$("addRating").value=a.rating||"";showModal("addModal")}
+ if(remove){const id=Number(remove.dataset.remove);library=library.filter(x=>x.mal_id!==id);persistLocal();if(currentUser)await deleteDoc(doc(db,"users",currentUser.uid,"anime",String(id)));renderLibrary()}
+});
+$("saveAnimeBtn").onclick=async()=>{
+ if(!selectedAnime)return;
+ const item={...selectedAnime,status:$("addStatus").value,progress:Math.max(0,Number($("addProgress").value)||0),rating:Math.min(10,Math.max(0,Number($("addRating").value)||0))};
+ library=library.filter(x=>x.mal_id!==item.mal_id);library.unshift(item);persistLocal();renderLibrary();
+ if(currentUser){try{await setDoc(doc(db,"users",currentUser.uid,"anime",String(item.mal_id)),item);toast("saveMessage","Saved and synced to your account ✓")}catch(e){toast("saveMessage","Saved on this device, but cloud sync failed: "+e.message);return}}
+ else toast("saveMessage","Saved on this device. Sign in to sync across devices.");
+ setTimeout(()=>closeModal("addModal"),700);
+};
+$("accountBtn").onclick=()=>{if(currentUser){if(confirm("Sign out of Anime Paradise?"))signOut(auth)}else{authMode="login";updateAuthModal();showModal("authModal")}};
+function updateAuthModal(){
+ $("authTitle").textContent=authMode==="login"?"Welcome back":"Create your account";
+ $("emailBtn").textContent=authMode==="login"?"Sign in":"Create account";
+ $("authSwitchText").textContent=authMode==="login"?"New here?":"Already have an account?";
+ $("authSwitch").textContent=authMode==="login"?"Create account":"Sign in";
+ toast("authMessage","");
+}
+$("authSwitch").onclick=e=>{e.preventDefault();authMode=authMode==="login"?"signup":"login";updateAuthModal()};
+$("emailBtn").onclick=async()=>{
+ if(!auth){toast("authMessage","Add your Firebase configuration in the code first.");return}
+ const email=$("authEmail").value.trim(),password=$("authPassword").value;
+ if(!email||password.length<6){toast("authMessage","Enter a valid email and a password with at least 6 characters.");return}
+ try{if(authMode==="signup")await createUserWithEmailAndPassword(auth,email,password);else await signInWithEmailAndPassword(auth,email,password);closeModal("authModal")}
+ catch(e){toast("authMessage",e.message)}
+};
+$("googleBtn").onclick=async()=>{if(!auth){toast("authMessage","Add your Firebase configuration in the code first.");return}try{await signInWithPopup(auth,new GoogleAuthProvider());closeModal("authModal")}catch(e){toast("authMessage",e.message)}};
+function initFirebase(){
+ if(!firebaseReady){$("syncState").textContent="Firebase setup needed";return}
+ try{const app=initializeApp(firebaseConfig);auth=getAuth(app);db=getFirestore(app);
+ onAuthStateChanged(auth,async user=>{
+  currentUser=user;$("accountBtn").textContent=user?(user.displayName||user.email.split("@")[0]):"Sign in";
+  $("welcomeText").textContent=user?`Welcome, ${user.displayName||user.email.split("@")[0]}.`:"A home for every anime fan.";
+  $("syncState").textContent=user?"Syncing your library…":"Sign in to sync";
+  if(unsubscribe){unsubscribe();unsubscribe=null}
+  if(user){unsubscribe=onSnapshot(collection(db,"users",user.uid,"anime"),snap=>{
+    const cloud=snap.docs.map(d=>d.data());const merged=new Map(library.map(a=>[a.mal_id,a]));cloud.forEach(a=>merged.set(a.mal_id,a));library=[...merged.values()];persistLocal();renderLibrary();$("syncState").textContent="Cloud sync active ✓";
+   },err=>{$("syncState").textContent="Sync error: "+err.message})}
+  else{$("syncState").textContent="Saved on this device";renderLibrary()}
+ });
+ }catch(e){$("syncState").textContent="Firebase config error";console.error(e)}
+}
+initFirebase();searchAnime("");
+</script>
+</body>
+</html>
